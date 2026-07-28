@@ -1,861 +1,229 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Perfect Massage Therapy | Registered Massage Therapist in Winnipeg</title>
-  <meta name="description" content="Perfect Massage Therapy by Jaskaran Kaur Dhillon (RMT) in Winnipeg. Therapeutic massage, relaxation, and TMJ pain support. Direct billing available for most insurance providers." />
-  <meta name="robots" content="index,follow" />
-
-  <!-- Social previews -->
-  <meta property="og:title" content="Perfect Massage Therapy | Registered Massage Therapist in Winnipeg" />
-  <meta property="og:description" content="Therapeutic massage, relaxation, and TMJ pain support. Book by call/text or send an inquiry." />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="en_CA" />
-
-  <link rel="icon" href="logo.png" />
-
-  <!-- Brand palette pulled from your logo -->
+  <meta name="description" content="Book registered massage therapy online with Jaskaran Kaur Dhillon, RMT in Winnipeg. Direct billing available for most insurance providers.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'sha256-RY+jwXJKr+pRm4nQ8R6CSexEmRIQCqgaoDFFlrucqvk='; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="format-detection" content="telephone=yes">
+  <meta name="theme-color" content="#155e63">
+  <link rel="icon" href="logo.png" type="image/png">
   <style>
     :root{
-      --bg-1:#F7FAFA;           /* soft clinic white */
-      --bg-2:#FFFFFF;           /* white */
-      --text:#475569;           /* slate text */
-      --heading:#1F3F44;        /* deep navy-teal */
-      --primary:#2F6F73;        /* deep teal */
-      --primary-2:#5FA6A3;      /* soft jade */
-      --accent:#8B7FAF;         /* muted lavender */
-      --gold:#D6C39A;           /* soft gold */
-      --border:#E3EFEF;         /* gentle border */
-      --shadow: 0 10px 30px rgba(31,63,68,.10);
-      --shadow2: 0 6px 18px rgba(31,63,68,.08);
-      --radius: 18px;
-      --radius2: 26px;
-      --max: 1120px;
-      --focus: 0 0 0 4px rgba(95,166,163,.25);
-      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      --ink:#16323a; --muted:#5d7278; --primary:#155e63; --primary2:#287f78;
+      --pale:#eef8f5; --warm:#f8f6f0; --line:#dbe8e5; --white:#fff;
+      --shadow:0 16px 45px rgba(18,62,66,.10); --radius:22px;
     }
-
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{
-      margin:0;
-      font-family:var(--font);
-      color:var(--text);
-      background: linear-gradient(to bottom, var(--bg-1), var(--bg-2));
-    }
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fbfdfc;line-height:1.6}
     a{color:inherit}
-    .container{max-width:var(--max); margin:0 auto; padding:0 18px}
-    .topbar{
-      background: linear-gradient(90deg, var(--heading), var(--primary));
-      color:#fff;
-      font-size:14px;
+    img{max-width:100%;display:block}
+    .wrap{width:min(1120px,calc(100% - 34px));margin:auto}
+    .topbar{background:#0f4b50;color:#fff;text-align:center;padding:9px 15px;font-size:.92rem}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:78px}
+    .brand{display:flex;align-items:center;gap:13px;text-decoration:none;font-weight:800;line-height:1.15}
+    .brand img{width:54px;height:54px;object-fit:contain;border-radius:50%}
+    .brand small{display:block;color:var(--muted);font-weight:600;margin-top:4px}
+    nav{display:flex;align-items:center;gap:22px}
+    nav a{text-decoration:none;font-weight:650;font-size:.95rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:13px 20px;text-decoration:none;font-weight:800;border:1px solid transparent;transition:.2s ease;cursor:pointer}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 22px rgba(21,94,99,.22)}
+    .btn-primary:hover{background:#104f54}
+    .btn-light{background:#fff;color:var(--primary);border-color:#bcd8d3}
+    .btn-outline{background:transparent;color:var(--primary);border-color:var(--primary)}
+    .hero{padding:76px 0 56px;background:radial-gradient(circle at 86% 16%,#dff5ef 0,transparent 36%),linear-gradient(135deg,#f7fbfa,#f8f6f0)}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}
+    .eyebrow{display:inline-block;background:#dff2ed;color:#155e63;border-radius:999px;padding:7px 12px;font-size:.86rem;font-weight:800;letter-spacing:.02em}
+    h1{font-size:clamp(2.35rem,5vw,4.6rem);line-height:1.03;letter-spacing:-.05em;margin:18px 0 20px;max-width:780px}
+    h2{font-size:clamp(1.85rem,3.5vw,3rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 14px}
+    h3{margin:0 0 10px;font-size:1.2rem}
+    .lead{font-size:1.16rem;color:var(--muted);max-width:700px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .trust{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:26px;color:#3e5b61;font-weight:650;font-size:.94rem}
+    .hero-card{background:#fff;border:1px solid var(--line);border-radius:30px;padding:22px;box-shadow:var(--shadow)}
+    .hero-card img{width:100%;max-height:360px;object-fit:contain;border-radius:20px;background:#f3faf8}
+    .hero-card p{text-align:center;margin:15px 0 2px;font-weight:800}
+    section{padding:74px 0}
+    .section-head{max-width:720px;margin-bottom:32px}
+    .section-head p{color:var(--muted);margin:0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:27px;box-shadow:0 10px 30px rgba(17,72,77,.06)}
+    .price{font-size:2.2rem;line-height:1;font-weight:900;color:var(--primary);margin:16px 0 8px}
+    .price-date{font-weight:800;color:#31565a;margin-bottom:4px}
+    .price-note{font-size:.9rem;color:var(--muted);margin-bottom:16px;min-height:1.5em}
+    .card p{color:var(--muted);margin:0 0 20px}
+    .service-no{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#dff2ed;color:var(--primary);font-weight:900;margin-bottom:16px}
+    .pale{background:var(--pale)}
+    .booking-box{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:#0f4b50;color:#fff;border-radius:30px;padding:38px;box-shadow:var(--shadow)}
+    .booking-box p{color:#d8ece9}
+    .steps{display:grid;gap:14px}
+    .step{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);padding:15px;border-radius:16px}
+    .step b{display:grid;place-items:center;min-width:30px;height:30px;border-radius:50%;background:#fff;color:#0f4b50}
+    .policy{border-left:5px solid var(--primary);background:#fff;padding:24px 26px;border-radius:0 18px 18px 0;box-shadow:0 10px 30px rgba(17,72,77,.06)}
+    .policy ul{margin:12px 0 0;padding-left:20px}
+    .policy li{margin:8px 0}
+    .notice{margin-top:24px;background:#fff8e8;border:1px solid #efdca8;padding:18px 20px;border-radius:16px;color:#644f1e}
+    .about{display:grid;grid-template-columns:.85fr 1.15fr;gap:36px;align-items:center}
+    .about img{width:100%;max-width:420px;margin:auto;border-radius:28px;background:#fff;border:1px solid var(--line);padding:16px;box-shadow:var(--shadow)}
+    .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .contact-item{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+    .contact-item b{display:block;margin-bottom:5px}
+    footer{background:#0b373b;color:#d9eeee;padding:30px 0}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+    .small{font-size:.9rem;color:var(--muted)}
+    .secure{display:flex;gap:10px;align-items:flex-start;background:#eff8f5;border:1px solid #cfe6e0;padding:15px 18px;border-radius:16px;margin-top:18px;color:#31565a}
+    .secure strong{color:#174f54}
+    @media(max-width:850px){
+      nav a:not(.btn){display:none}.hero-grid,.booking-box,.about{grid-template-columns:1fr}.grid-3,.contact-grid{grid-template-columns:1fr}.hero{padding-top:48px}.hero-card{max-width:560px}.nav{min-height:70px}.brand span{font-size:.92rem}.brand img{width:46px;height:46px}
     }
-    .topbar .row{
-      display:flex; flex-wrap:wrap; gap:10px;
-      align-items:center; justify-content:space-between;
-      padding:10px 0;
-    }
-    .pill{
-      display:inline-flex; gap:8px; align-items:center;
-      background: rgba(255,255,255,.12);
-      border:1px solid rgba(255,255,255,.18);
-      padding:7px 12px; border-radius:999px;
-    }
-    .dot{width:10px;height:10px;border-radius:999px;background:#35d399; display:inline-block}
-    .link{color:#fff; text-decoration:underline; text-underline-offset:3px; opacity:.95}
-    .link:hover{opacity:1}
-
-    header{
-      position:sticky; top:0; z-index:50;
-      backdrop-filter: blur(10px);
-      background: rgba(255,255,255,.75);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav{
-      display:flex; align-items:center; justify-content:space-between;
-      padding:14px 0;
-      gap:12px;
-    }
-    .brand{
-      display:flex; align-items:center; gap:12px; text-decoration:none;
-    }
-    .logo-wrap{
-      width:44px; height:44px; border-radius:14px; overflow:hidden;
-      background:#fff; border:1px solid var(--border);
-      box-shadow: var(--shadow2);
-      display:grid; place-items:center;
-    }
-    .logo-wrap img{width:100%; height:100%; object-fit:contain}
-    .brand .title{font-weight:700; color:var(--heading); line-height:1.05}
-    .brand .sub{font-size:12px; color: #5b6b73; margin-top:2px}
-    nav .menu{
-      display:none;
-      gap:18px; align-items:center;
-      font-size:14px;
-    }
-    nav .menu a{ text-decoration:none; color:#3f5560 }
-    nav .menu a:hover{ color:var(--heading) }
-    .actions{display:flex; gap:10px; align-items:center}
-    .btn{
-      display:inline-flex; align-items:center; justify-content:center;
-      gap:8px;
-      padding:10px 14px;
-      border-radius:14px;
-      font-weight:600;
-      font-size:14px;
-      text-decoration:none;
-      border:1px solid transparent;
-      cursor:pointer;
-      transition: transform .08s ease, background .12s ease, border-color .12s ease, opacity .12s ease;
-      user-select:none;
-      white-space:nowrap;
-    }
-    .btn:active{transform: translateY(1px)}
-    .btn-primary{
-      background: var(--primary);
-      color:#fff;
-      box-shadow: var(--shadow2);
-    }
-    .btn-primary:hover{background: var(--heading)}
-    .btn-secondary{
-      background:#fff;
-      border-color: rgba(95,166,163,.55);
-      color: var(--primary);
-    }
-    .btn-secondary:hover{background: rgba(95,166,163,.10)}
-    .btn-ghost{
-      background: transparent;
-      border-color: rgba(31,63,68,.15);
-      color: var(--heading);
-    }
-    .btn-ghost:hover{background: rgba(31,63,68,.05)}
-
-    .section{padding:54px 0}
-    .hero{padding:38px 0 34px}
-    .grid{display:grid; gap:22px}
-    .grid-2{grid-template-columns: 1fr}
-    .grid-3{grid-template-columns: 1fr}
-    .card{
-      background:#fff;
-      border:1px solid var(--border);
-      border-radius: var(--radius2);
-      padding:22px;
-      box-shadow: var(--shadow2);
-    }
-    .soft{
-      background: rgba(95,166,163,.08);
-      border-color: rgba(95,166,163,.22);
-      box-shadow:none;
-    }
-    .eyebrow{
-      display:inline-flex; align-items:center; gap:10px;
-      padding:8px 14px;
-      border-radius:999px;
-      background: rgba(31,63,68,.06);
-      border:1px solid rgba(31,63,68,.10);
-      color:#38555c;
-      font-size:14px;
-      width: fit-content;
-    }
-    .h1{
-      margin:14px 0 0;
-      font-size: 40px;
-      line-height:1.08;
-      color: var(--heading);
-      letter-spacing: -0.02em;
-      font-weight: 800;
-    }
-    .lead{
-      margin:14px 0 0;
-      font-size: 18px;
-      line-height:1.55;
-      color:#3f5560;
-    }
-    .badge-row{margin-top:18px; display:grid; gap:12px; grid-template-columns:1fr}
-    .badge{
-      border-radius: var(--radius);
-      border:1px solid var(--border);
-      background:#fff;
-      padding:14px;
-      display:flex; flex-direction:column; gap:6px;
-    }
-    .badge .k{font-size:12px; color:#60727c}
-    .badge .v{font-weight:700; color:var(--heading)}
-    .muted{color:#6a7b84}
-    .accent{color:var(--accent); font-weight:700}
-    .gold{color:var(--gold); font-weight:700}
-    .divider{border-top:1px solid var(--border)}
-    .pricing{
-      display:grid; gap:14px; margin-top:18px;
-    }
-    .price-row{
-      display:flex; justify-content:space-between; gap:12px; align-items:center;
-      padding:14px;
-      border-radius: var(--radius);
-      background: rgba(95,166,163,.08);
-      border:1px solid rgba(95,166,163,.18);
-    }
-    .price-row .name{font-weight:700; color:var(--heading)}
-    .price-row .desc{font-size:13px; color:#4c626d}
-    .price{font-weight:800; color:var(--heading)}
-    .kicker{
-      font-size:13px;
-      color:#6b7e88;
-      margin-top:10px;
-    }
-    .title2{
-      font-size:28px;
-      color:var(--heading);
-      font-weight:800;
-      letter-spacing:-0.01em;
-      margin:0;
-    }
-    .p{margin:10px 0 0; line-height:1.6}
-    .services{margin-top:18px}
-    .service{
-      padding:20px;
-      border-radius: var(--radius2);
-      border:1px solid var(--border);
-      background:#fff;
-      box-shadow: var(--shadow2);
-    }
-    .service h3{margin:12px 0 0; font-size:18px; color:var(--heading)}
-    .service p{margin:10px 0 0; line-height:1.6}
-    .icon{
-      width:42px; height:42px; border-radius:16px;
-      background: linear-gradient(180deg, rgba(47,111,115,.12), rgba(95,166,163,.10));
-      border:1px solid rgba(47,111,115,.22);
-      display:grid; place-items:center;
-      color: var(--primary);
-      font-weight:900;
-    }
-    .list{margin:12px 0 0; padding-left:18px; color:#425861}
-    .list li{margin:6px 0}
-    .policy-grid{margin-top:16px}
-    .notice{
-      border-radius: var(--radius2);
-      border:1px solid rgba(214,195,154,.45);
-      background: rgba(214,195,154,.14);
-      padding:16px;
-      color:#3f5560;
-    }
-
-    form{display:grid; gap:14px}
-    label{font-size:13px; font-weight:700; color:#334a53}
-    input, select, textarea{
-      width:100%;
-      padding:12px 12px;
-      border-radius:14px;
-      border:1px solid rgba(31,63,68,.18);
-      background:#fff;
-      font: inherit;
-      color:#23343a;
-      outline:none;
-      transition: box-shadow .12s ease, border-color .12s ease;
-    }
-    input:focus, select:focus, textarea:focus{
-      border-color: rgba(95,166,163,.8);
-      box-shadow: var(--focus);
-    }
-    textarea{min-height:110px; resize:vertical}
-    .row2{display:grid; gap:12px; grid-template-columns: 1fr}
-    .small{font-size:12px; color:#6a7b84; line-height:1.5}
-    .checkbox{display:flex; gap:10px; align-items:flex-start}
-    .checkbox input{width:auto; margin-top:4px}
-    .footer{
-      padding:26px 0;
-      border-top:1px solid var(--border);
-      background:#fff;
-    }
-    .footer .row{display:flex; flex-direction:column; gap:12px}
-    .footer .links{display:flex; flex-wrap:wrap; gap:14px}
-    .footer a{color:#3f5560; text-decoration:none}
-    .footer a:hover{color:var(--heading); text-decoration:underline; text-underline-offset:3px}
-
-    .gbtn{
-      display:inline-flex; align-items:center; justify-content:center;
-      gap:8px;
-      padding:10px 14px;
-      border-radius:14px;
-      font-weight:700;
-      font-size:14px;
-      text-decoration:none;
-      border:1px solid rgba(31,63,68,.16);
-      background:#fff;
-      color: var(--heading);
-    }
-    .gbtn:hover{background: rgba(31,63,68,.05)}
-
-    /* responsive */
-    @media (min-width: 860px){
-      nav .menu{display:flex}
-      .grid-2{grid-template-columns: 1.15fr .85fr}
-      .grid-3{grid-template-columns: repeat(3, 1fr)}
-      .badge-row{grid-template-columns: repeat(3, 1fr)}
-      .row2{grid-template-columns: 1fr 1fr}
-      .footer .row{flex-direction:row; align-items:flex-start; justify-content:space-between}
-    }
-    @media (max-width: 859px){
-      .h1{font-size: 34px}
-    }
+    @media(max-width:520px){.wrap{width:min(100% - 24px,1120px)}.btn{width:100%}.actions{display:grid}.booking-box{padding:25px}.topbar{font-size:.8rem}.brand small{display:none}h1{font-size:2.55rem}}
   </style>
-
-  <!-- LocalBusiness schema -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Perfect Massage Therapy by Jaskaran Kaur Dhillon",
-    "description": "Registered Massage Therapist (RMT) in Winnipeg offering therapeutic massage, relaxation massage, and TMJ pain support (advanced training). Direct billing available for most insurance providers.",
-    "areaServed": "Winnipeg, MB",
-    "url": "https://YOUR-DOMAIN-HERE.com",
-    "telephone": "+1-431-557-7835",
-    "email": "rmtjazzdhillon@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Unit A, 2810 Pembina Highway",
-      "addressLocality": "Winnipeg",
-      "addressRegion": "MB",
-      "postalCode": "R3T 2H8",
-      "addressCountry": "CA"
-    },
-    "priceRange": "$$",
-    "sameAs": [
-      "https://share.google/drLyVQzEtkMMrWHpI"
-    ]
-  }
-  </script>
 </head>
-
 <body>
-  <!-- Top bar -->
-  <div class="topbar">
-    <div class="container">
-      <div class="row">
-        <div class="pill">
-          <span class="dot"></span>
-          <span>Accepting new clients</span>
-        </div>
-        <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center; justify-content:flex-end;">
-          <a class="link" href="#inquiry">Send inquiry</a>
-          <span style="opacity:.7;">|</span>
-          <a class="link" href="tel:+14315577835">Call/Text: (431) 557-7835</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Header -->
+  <div class="topbar">New pricing effective August 1, 2026 • Online booking and secure intake forms</div>
   <header>
-    <div class="container">
-      <div class="nav">
-        <a class="brand" href="#top" aria-label="Perfect Massage Therapy home">
-          <span class="logo-wrap"><img src="logo.png" alt="Perfect Massage Therapy logo"></span>
-          <span>
-            <div class="title">Perfect Massage Therapy</div>
-            <div class="sub">by Jaskaran Kaur Dhillon • Registered Massage Therapist</div>
-          </span>
-        </a>
-
-        <nav>
-          <div class="menu" aria-label="Site navigation">
-            <a href="#services">Services</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#policies">Policies</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-          </div>
-        </nav>
-
-        <div class="actions">
-          <a class="gbtn" href="https://share.google/drLyVQzEtkMMrWHpI" target="_blank" rel="noopener">Google Reviews & Directions</a>
-          <a class="btn btn-primary" href="tel:+14315577835">Call/Text to book</a>
-        </div>
-      </div>
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Perfect Massage Therapy home">
+        <img src="logo.png" alt="Jaskaran Kaur Dhillon, Registered Massage Therapist logo">
+        <span>Perfect Massage Therapy<small>Jaskaran Kaur Dhillon, RMT</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#policy">Policy</a><a href="#contact">Contact</a>
+        <a class="btn btn-primary" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book Online</a>
+      </nav>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero -->
     <section class="hero">
-      <div class="container">
-        <div class="card soft" style="padding:16px 18px; margin-bottom:18px;">
-          <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between;">
-            <div class="muted"><strong style="color:var(--heading);">Clinic:</strong> Unit A, 2810 Pembina Highway, Winnipeg, MB <strong style="color:var(--heading);">R3T 2H8</strong></div>
-            <div style="display:flex; gap:10px; flex-wrap:wrap;">
-              <a class="btn btn-primary" href="tel:+14315577835">Call/Text (431) 557-7835</a>
-              <a class="btn btn-secondary" href="#inquiry">Send inquiry</a>
-            </div>
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Registered Massage Therapist • Winnipeg</span>
+          <h1>Professional massage therapy, booked on your schedule.</h1>
+          <p class="lead">View live availability and book online instantly. Therapeutic, relaxation, and TMJ pain support sessions are personalized to your comfort and goals.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">View Availability & Book</a>
+            <a class="btn btn-light" href="sms:+14315577835?body=Hi%20Jaskaran%2C%20I%20have%20a%20question%20about%20massage%20therapy.">Send a Text Enquiry</a>
           </div>
+          <div class="trust"><span>✓ Secure Square booking</span><span>✓ Insurance receipts</span><span>✓ Consent-first care</span></div>
         </div>
+        <div class="hero-card">
+          <img src="logo.png" alt="Perfect Massage Therapy logo">
+          <p>Advanced training in TMJ pain management</p>
+        </div>
+      </div>
+    </section>
 
-        <div class="grid grid-2">
+    <section id="pricing">
+      <div class="wrap">
+        <div class="section-head"><h2>Session pricing</h2><p>Prices update automatically on August 1, 2026. Insurance coverage depends on each client’s plan.</p></div>
+        <div class="grid-3">
+          <article class="card price-card" data-old-price="$99.75" data-new-price="$105"><h3>60 minutes</h3><div class="price">$105</div><div class="price-date">Effective August 1, 2026</div><div class="price-note">Appointments before August 1: $99.75</div><p>Focused therapeutic or relaxation massage.</p><a class="btn btn-outline" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book 60 Minutes</a></article>
+          <article class="card price-card" data-old-price="$145" data-new-price="$155"><h3>90 minutes</h3><div class="price">$155</div><div class="price-date">Effective August 1, 2026</div><div class="price-note">Appointments before August 1: $145</div><p>More time for multiple areas or full-body care.</p><a class="btn btn-outline" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book 90 Minutes</a></article>
+          <article class="card price-card" data-old-price="$199.50" data-new-price="$210"><h3>120 minutes</h3><div class="price">$210</div><div class="price-date">Effective August 1, 2026</div><div class="price-note">Appointments before August 1: $199.50</div><p>Extended full-body and focused therapeutic work.</p><a class="btn btn-outline" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book 120 Minutes</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="pale">
+      <div class="wrap">
+        <div class="section-head"><h2>Massage therapy services</h2><p>Pressure and techniques are adjusted throughout the appointment based on your comfort.</p></div>
+        <div class="grid-3">
+          <article class="card"><div class="service-no">1</div><h3>Therapeutic Massage</h3><p>Targeted care for neck, shoulders, back, hips, muscle tension, and mobility concerns.</p></article>
+          <article class="card"><div class="service-no">2</div><h3>Relaxation Massage</h3><p>Calming full-body treatment to reduce stress, support sleep, and ease general tension.</p></article>
+          <article class="card"><div class="service-no">3</div><h3>TMJ Pain Support</h3><p>Consent-based support for jaw tension and related neck, upper-back, and headache patterns.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking">
+      <div class="wrap">
+        <div class="booking-box">
           <div>
-            <div class="eyebrow"><span class="dot" style="background:var(--primary-2)"></span> Registered Massage Therapist (RMT) • Winnipeg</div>
-            <h1 class="h1">Relief that feels professional, safe, and personalized.</h1>
-            <p class="lead">
-              Therapeutic massage for neck/shoulders, back pain, stress, and muscle tension — plus jaw/TMJ pain support.
-              <span class="accent">Advanced training in TMJ pain management.</span>
-            </p>
-
-            <div style="margin-top:18px; display:flex; gap:10px; flex-wrap:wrap;">
-              <a class="btn btn-primary" href="tel:+14315577835">Call/Text to book</a>
-              <a class="btn btn-secondary" href="#inquiry">Send inquiry</a>
-            </div>
-
-            <div class="badge-row">
-              <div class="badge">
-                <div class="k">Insurance</div>
-                <div class="v">Direct billing (most providers)</div>
-              </div>
-              <div class="badge">
-                <div class="k">Clinic style</div>
-                <div class="v">Therapeutic + Relaxation</div>
-              </div>
-              <div class="badge">
-                <div class="k">TMJ</div>
-                <div class="v">Jaw pain support</div>
-              </div>
-            </div>
-
-            <p class="kicker">
-              *Massage therapy supports wellness and may help reduce pain/tension. It does not replace medical care.
-            </p>
+            <h2>Book online and complete intake securely</h2>
+            <p>Square shows live availability. Once booking is completed, the appointment is added automatically. A secure intake form can then be sent by text or email through Square.</p>
+            <a class="btn btn-light" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Open Secure Booking</a>
           </div>
-
-          <div class="card">
-            <h2 class="title2" style="margin-bottom:10px;">Session options</h2>
-            <div class="pricing">
-              <div class="price-row">
-                <div>
-                  <div class="name">60 min Massage</div>
-                  <div class="desc">Therapeutic / Relaxation</div>
-                </div>
-                <div class="price">$99.75</div>
-              </div>
-              <div class="price-row">
-                <div>
-                  <div class="name">90 min Massage</div>
-                  <div class="desc">More time + more areas</div>
-                </div>
-                <div class="price">$145</div>
-              </div>
-              <div class="price-row">
-                <div>
-                  <div class="name">120 min Massage</div>
-                  <div class="desc">Full body + focused work</div>
-                </div>
-                <div class="price">$199.50</div>
-              </div>
-            </div>
-
-            <div class="notice" style="margin-top:14px;">
-              <strong>Direct billing:</strong> available for most insurance providers (coverage depends on your plan).
-            </div>
-
-            <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
-              <a class="btn btn-primary" href="#inquiry">Send inquiry</a>
-              <a class="btn btn-ghost" href="https://share.google/drLyVQzEtkMMrWHpI" target="_blank" rel="noopener">View on Google</a>
-            </div>
+          <div class="steps">
+            <div class="step"><b>1</b><span>Choose a service, available date, and time.</span></div>
+            <div class="step"><b>2</b><span>Enter contact information and a card securely in Square for no-show protection.</span></div>
+            <div class="step"><b>3</b><span>Complete the secure intake form sent by Square through text or email.</span></div>
+            <div class="step"><b>4</b><span>Receive a reminder one day before the appointment.</span></div>
           </div>
+        </div>
+        <div class="secure"><span aria-hidden="true">🔒</span><div><strong>Card and health-information security:</strong> This website never asks for or stores card numbers, expiry dates, CVV codes, or health-history details. Card information and intake forms are completed only through Square’s secure system.</div></div>
+      </div>
+    </section>
+
+    <section id="policy" class="pale">
+      <div class="wrap">
+        <div class="section-head"><h2>Cancellation and no-show policy</h2><p>A valid card is required through Square to protect reserved appointment time.</p></div>
+        <div class="policy">
+          <h3>24-hour notice</h3>
+          <ul>
+            <li>Your card is not charged simply for booking unless Square clearly shows otherwise.</li>
+            <li>Appointments cancelled with less than 24 hours’ notice or missed without notice may be charged the cancellation or no-show fee displayed during booking.</li>
+            <li>Cancellation and no-show fees are the client’s responsibility and cannot be billed to insurance because no treatment was provided.</li>
+            <li>By completing the Square booking, the client accepts the policy presented during checkout.</li>
+          </ul>
+        </div>
+        <div class="notice"><strong>Insurance:</strong> Direct billing may be available for treatment appointments, depending on the client’s plan. Do not send insurance identification, date of birth, or card information through ordinary website messages, email, or text.</div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <img src="logo.png" alt="Jaskaran Kaur Dhillon, RMT">
+        <div>
+          <span class="eyebrow">About your therapist</span>
+          <h2>Jaskaran Kaur Dhillon, RMT</h2>
+          <p>I provide professional, respectful, and personalized registered massage therapy. Each session begins with a brief intake so treatment can be adjusted to your goals, health history, and comfort.</p>
+          <p><strong>MTAM Registration:</strong> MT251202AM<br><strong>Clinic:</strong> Unit A, 2810 Pembina Highway, Winnipeg, Manitoba R3T 2H8</p>
+          <div class="actions"><a class="btn btn-primary" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book Online</a><a class="btn btn-light" href="tel:+14315577835">Call (431) 557-7835</a></div>
         </div>
       </div>
     </section>
 
-    <div class="divider"></div>
-
-    <!-- Services -->
-    <section id="services" class="section">
-      <div class="container">
-        <h2 class="title2">Services</h2>
-        <p class="p">Choose a style that matches your goals. Not sure? I’ll guide you during intake.</p>
-
-        <div class="services grid grid-3">
-          <div class="service">
-            <div class="icon">1</div>
-            <h3>Therapeutic Massage</h3>
-            <p>For neck/shoulders, back pain, hip tightness, and muscle tension. Techniques are adapted to your comfort.</p>
-            <ul class="list">
-              <li>Targeted work + mobility support</li>
-              <li>Pressure adjusted to your tolerance</li>
-              <li>Professional draping and consent-first care</li>
-            </ul>
-          </div>
-
-          <div class="service">
-            <div class="icon">2</div>
-            <h3>Relaxation Massage</h3>
-            <p>A calm, full-body session to reduce stress, improve sleep, and ease general tension.</p>
-            <ul class="list">
-              <li>Slow, flowing techniques</li>
-              <li>Nervous system calming</li>
-              <li>Great for first-time clients</li>
-            </ul>
-          </div>
-
-          <div class="service">
-            <div class="icon">3</div>
-            <h3>TMJ Pain Support</h3>
-            <p>Support for jaw tension and related headache patterns. Always consent-based and within scope.</p>
-            <div class="notice" style="margin-top:12px; border-color: rgba(139,127,175,.35); background: rgba(139,127,175,.10);">
-              <div><strong class="accent">Advanced training in TMJ pain management</strong></div>
-              <div class="small" style="margin-top:6px;">Focus may include jaw, neck, upper back, and posture support.</div>
-            </div>
-          </div>
+    <section id="contact" class="pale">
+      <div class="wrap">
+        <div class="section-head"><h2>Contact</h2><p>For appointment availability, use online booking. For a question, call or text directly.</p></div>
+        <div class="contact-grid">
+          <div class="contact-item"><b>Call or text</b><a href="tel:+14315577835">(431) 557-7835</a></div>
+          <div class="contact-item"><b>Email</b><a href="mailto:rmtjazzdhillon@gmail.com">rmtjazzdhillon@gmail.com</a></div>
+          <div class="contact-item"><b>Clinic</b><span>Unit A, 2810 Pembina Highway<br>Winnipeg, MB R3T 2H8</span></div>
         </div>
       </div>
     </section>
-
-    <!-- Pricing -->
-    <section id="pricing" class="section" style="background:#fff; border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
-      <div class="container">
-        <h2 class="title2">Pricing</h2>
-        <p class="p">Transparent rates. Receipts provided for insurance claims.</p>
-
-        <div class="grid grid-3" style="margin-top:18px;">
-          <div class="card">
-            <div class="muted">60 minutes</div>
-            <div style="font-size:32px; font-weight:900; color:var(--heading); margin-top:8px;">$99.75</div>
-            <div class="small" style="margin-top:10px;">Great for therapeutic or relaxation.</div>
-          </div>
-          <div class="card">
-            <div class="muted">90 minutes</div>
-            <div style="font-size:32px; font-weight:900; color:var(--heading); margin-top:8px;">$145</div>
-            <div class="small" style="margin-top:10px;">More time + more areas.</div>
-          </div>
-          <div class="card">
-            <div class="muted">120 minutes</div>
-            <div style="font-size:32px; font-weight:900; color:var(--heading); margin-top:8px;">$199.50</div>
-            <div class="small" style="margin-top:10px;">Full body + focused work.</div>
-          </div>
-        </div>
-
-        <div class="grid grid-2" style="margin-top:18px;">
-          <div class="card soft">
-            <strong style="color:var(--heading);">Direct billing</strong>
-            <p class="p">Available for most insurance providers (coverage depends on your plan).</p>
-          </div>
-          <div class="card soft">
-            <strong style="color:var(--heading);">Payments</strong>
-            <p class="p">Cash, e-Transfer, and card payments may be available (varies by location/setup). No card details are collected on this website.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Policies -->
-    <section id="policies" class="section">
-      <div class="container">
-        <h2 class="title2">Booking policies</h2>
-        <p class="p">Clear confirmation rules to protect your time and mine.</p>
-
-        <div class="policy-grid grid grid-3">
-          <div class="card">
-            <strong style="color:var(--heading);">Direct billing confirmation</strong>
-            <p class="p"><strong>Insurance details are required</strong> to confirm appointments requested for direct billing.</p>
-          </div>
-          <div class="card">
-            <strong style="color:var(--heading);">Without insurance</strong>
-            <p class="p">Appointments requested <strong>without insurance information</strong> require a <strong>50% deposit</strong> to confirm the booking.</p>
-          </div>
-          <div class="card">
-            <strong style="color:var(--heading);">No insurance + no deposit</strong>
-            <p class="p">If no insurance details or deposit are provided, availability must be <strong>reconfirmed at least 1 hour prior to arrival</strong>.</p>
-          </div>
-        </div>
-
-        <div class="notice" style="margin-top:16px;">
-          Deposit payments (if needed) are arranged after availability is confirmed. No card details are collected on this website.
-        </div>
-      </div>
-    </section>
-
-    <!-- Inquiry -->
-    <section id="inquiry" class="section" style="background:#fff; border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
-      <div class="container">
-        <div class="grid grid-2">
-          <div>
-            <h2 class="title2">Send an inquiry / request a slot</h2>
-            <p class="p">Appointments are booked by <strong>call, text, or inquiry form</strong>. Include your preferred date/time and session length.</p>
-
-            <div class="card soft" style="margin-top:14px;">
-              <strong style="color:var(--heading);">Contact</strong>
-              <p class="p" style="margin-top:8px;">
-                Phone/Text: <a href="tel:+14315577835" style="color:var(--primary); font-weight:800; text-decoration:none;">(431) 557-7835</a><br/>
-                Email: <a href="mailto:rmtjazzdhillon@gmail.com" style="color:var(--primary); font-weight:800; text-decoration:none;">rmtjazzdhillon@gmail.com</a>
-              </p>
-              <p class="small"><strong>Direct billing</strong> is available for most insurance providers (coverage depends on your plan).</p>
-            </div>
-
-            <div class="card" style="margin-top:14px;">
-              <strong style="color:var(--heading);">Important notice</strong>
-              <p class="p">Submitting this form does not automatically confirm an appointment. Appointments are confirmed after availability is reviewed.</p>
-              <ul class="list">
-                <li>If requesting <strong>direct billing</strong>, insurance details are required to confirm the appointment.</li>
-                <li>Without insurance info, a <strong>50% deposit</strong> is required to confirm the booking.</li>
-                <li>Without insurance or deposit, availability must be reconfirmed <strong>1 hour before arrival</strong>.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="card">
-            <form id="inquiryForm" action="https://formspree.io/f/xykjjrop" method="post">
-              <input type="hidden" name="_subject" value="New inquiry — Perfect Massage Therapy" />
-
-              <div>
-                <label for="fullName">Full name</label>
-                <input id="fullName" name="fullName" required placeholder="Your name" />
-              </div>
-
-              <div class="row2">
-                <div>
-                  <label for="phone">Phone</label>
-                  <input id="phone" name="phone" required placeholder="(431) 557-7835" />
-                </div>
-                <div>
-                  <label for="email">Email (optional)</label>
-                  <input id="email" name="email" type="email" placeholder="you@email.com" />
-                </div>
-              </div>
-
-              <div class="row2">
-                <div>
-                  <label for="sessionLength">Session length</label>
-                  <select id="sessionLength" name="sessionLength">
-                    <option selected>60 min ($99.75)</option>
-                    <option>90 min ($145)</option>
-                    <option>120 min ($199.50)</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="focus">Main concern (optional)</label>
-                  <input id="focus" name="focus" placeholder="Neck/back pain, stress, TMJ/jaw tension, etc." />
-                </div>
-              </div>
-
-              <div class="row2">
-                <div>
-                  <label for="preferredDate">Preferred date (optional)</label>
-                  <input id="preferredDate" name="preferredDate" type="date" />
-                </div>
-                <div>
-                  <label for="preferredTime">Preferred time (optional)</label>
-                  <input id="preferredTime" name="preferredTime" type="time" />
-                </div>
-              </div>
-
-              <div>
-                <label for="confirmMethod">How would you like to confirm your appointment?</label>
-                <select id="confirmMethod" name="confirmMethod">
-                  <option value="direct_billing" selected>Insurance (Direct Billing)</option>
-                  <option value="deposit">50% Deposit (Self-pay)</option>
-                  <option value="reconfirm">Reconfirm 1 hour before arrival (not guaranteed)</option>
-                </select>
-                <div id="confirmHint" class="small" style="margin-top:8px;"></div>
-              </div>
-
-              <div id="insuranceBlock" class="card soft" style="padding:14px; box-shadow:none;">
-                <strong style="color:var(--heading);">Insurance details <span class="gold">(required for direct billing)</span></strong>
-                <div class="row2" style="margin-top:10px;">
-                  <div>
-                    <label for="insurer">Insurance provider</label>
-                    <input id="insurer" name="insurer" placeholder="e.g., Canada Life, Blue Cross" />
-                  </div>
-                  <div>
-                    <label for="memberId">Member ID / Certificate #</label>
-                    <input id="memberId" name="memberId" placeholder="Member/Certificate #" />
-                  </div>
-                </div>
-                <div class="row2" style="margin-top:10px;">
-                  <div>
-                    <label for="policy">Policy # (optional)</label>
-                    <input id="policy" name="policy" placeholder="Policy #" />
-                  </div>
-                  <div>
-                    <label for="dob">DOB (optional)</label>
-                    <input id="dob" name="dob" type="date" />
-                  </div>
-                </div>
-                <div class="small" style="margin-top:8px;">Direct billing is available for most providers. Coverage depends on your plan.</div>
-              </div>
-
-              <div id="depositNote" class="notice" style="display:none;">
-                <strong>Deposit required</strong>
-                <div class="small" style="margin-top:6px;">A <strong>50% deposit</strong> is required to confirm bookings requested without insurance information. Payment instructions are provided after availability is confirmed.</div>
-              </div>
-
-              <div id="reconfirmNote" class="notice" style="display:none; border-color: rgba(31,63,68,.18); background: rgba(31,63,68,.05);">
-                <strong>Reconfirm 1 hour before</strong>
-                <div class="small" style="margin-top:6px;">If no insurance details or deposit are provided, availability is <strong>not guaranteed</strong> and must be reconfirmed at least <strong>1 hour prior to arrival</strong>.</div>
-              </div>
-
-              <div>
-                <label for="message">Your message / question</label>
-                <textarea id="message" name="message" required placeholder="Tell me what you need and your preferred times."></textarea>
-              </div>
-
-              <div class="checkbox">
-                <input id="consent" name="consent" type="checkbox" required />
-                <label for="consent" style="font-weight:600; color:#3f5560;">
-                  I consent to being contacted by phone/text/email to confirm availability and booking details.
-                </label>
-              </div>
-
-              <button type="submit" class="btn btn-primary" style="width:100%;">Send inquiry</button>
-
-              <div class="small">Your inquiry is sent securely via Formspree. No card details are collected on this website.</div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="section">
-      <div class="container">
-        <div class="grid grid-2">
-          <div>
-            <h2 class="title2">About</h2>
-            <p class="p">Hi, I’m <strong style="color:var(--heading);">Jaskaran Kaur Dhillon</strong>, a Registered Massage Therapist (RMT) in Winnipeg. My approach is professional, respectful, and personalized — focused on helping you feel better while staying within your comfort.</p>
-            <p class="p">I provide therapeutic and relaxation massage, and I also offer TMJ pain support with <strong class="accent">advanced training in TMJ pain management</strong>. Sessions begin with a short intake so we understand your goals and preferences.</p>
-          </div>
-
-          <div class="card soft">
-            <strong style="color:var(--heading);">Clinic</strong>
-            <p class="p">Unit A, 2810 Pembina Highway<br/>Winnipeg, MB <strong style="color:var(--heading);">R3T 2H8</strong></p>
-
-            <div class="notice" style="margin-top:12px; border-color: rgba(95,166,163,.25); background: rgba(95,166,163,.10);">
-              <strong>Direct billing</strong>
-              <div class="small" style="margin-top:6px;">Available for most insurance providers (coverage depends on your plan).</div>
-            </div>
-
-            <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
-              <a class="btn btn-secondary" href="#inquiry">Send inquiry</a>
-              <a class="btn btn-ghost" href="https://share.google/drLyVQzEtkMMrWHpI" target="_blank" rel="noopener">Google Profile</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section" style="background:#fff; border-top:1px solid var(--border);">
-      <div class="container">
-        <div class="grid grid-2">
-          <div>
-            <h2 class="title2">Contact</h2>
-            <p class="p">For questions, booking help, or availability checks.</p>
-
-            <div class="grid" style="margin-top:16px;">
-              <div class="card">
-                <div class="muted">Phone / Text</div>
-                <div style="margin-top:6px; font-weight:900; color:var(--heading); font-size:18px;">
-                  <a href="tel:+14315577835" style="text-decoration:none; color:var(--heading);">(431) 557-7835</a>
-                </div>
-              </div>
-
-              <div class="card">
-                <div class="muted">Email</div>
-                <div style="margin-top:6px; font-weight:900; color:var(--heading); font-size:18px;">
-                  <a href="mailto:rmtjazzdhillon@gmail.com" style="text-decoration:none; color:var(--heading);">rmtjazzdhillon@gmail.com</a>
-                </div>
-              </div>
-
-              <div class="card">
-                <div class="muted">Clinic address</div>
-                <div style="margin-top:6px; font-weight:800; color:var(--heading);">Unit A, 2810 Pembina Highway</div>
-                <div class="muted" style="margin-top:4px;">Winnipeg, MB • <strong style="color:var(--heading);">R3T 2H8</strong></div>
-
-                <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
-                  <a class="btn btn-primary" href="#inquiry">Send inquiry</a>
-                  <a class="gbtn" href="https://share.google/drLyVQzEtkMMrWHpI" target="_blank" rel="noopener">Google Reviews & Directions</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="card soft">
-            <strong style="color:var(--heading);">Map (optional)</strong>
-            <p class="p">If you want, paste your Google Maps “Embed a map” iframe here later.</p>
-            <div class="card" style="margin-top:12px; box-shadow:none;">
-              <div class="small">Google Maps embed placeholder</div>
-            </div>
-            <p class="small" style="margin-top:10px;">Tip: Google Maps → Share → Embed a map → copy iframe.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <div class="row">
-          <div>
-            <div style="display:flex; align-items:center; gap:12px;">
-              <span class="logo-wrap" style="width:40px;height:40px;"><img src="logo.png" alt="Logo"></span>
-              <div>
-                <div style="font-weight:900; color:var(--heading);">Perfect Massage Therapy</div>
-                <div class="small">Registered Massage Therapist • <span class="accent">Advanced training in TMJ pain management</span></div>
-              </div>
-            </div>
-            <div class="small" style="margin-top:10px;">
-              Unit A, 2810 Pembina Highway, Winnipeg, MB (R3T 2H8) • © <span id="year"></span>
-            </div>
-          </div>
-          <div class="links">
-            <a href="#services">Services</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#policies">Policies</a>
-            <a href="#inquiry">Inquiry</a>
-            <a href="https://share.google/drLyVQzEtkMMrWHpI" target="_blank" rel="noopener">Google Business Profile</a>
-          </div>
-        </div>
-      </div>
-    </footer>
   </main>
 
-  <script>
-    // Current year
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Conditional insurance requirements + notes
-    const confirmMethod = document.getElementById('confirmMethod');
-    const insurer = document.getElementById('insurer');
-    const memberId = document.getElementById('memberId');
-    const insuranceBlock = document.getElementById('insuranceBlock');
-    const depositNote = document.getElementById('depositNote');
-    const reconfirmNote = document.getElementById('reconfirmNote');
-    const confirmHint = document.getElementById('confirmHint');
-
-    function setRequired(on){
-      insurer.required = on;
-      memberId.required = on;
-      insuranceBlock.style.opacity = on ? '1' : '.75';
+  <footer>
+    <div class="wrap footer-row"><span>© 2026 Perfect Massage Therapy</span><span>Jaskaran Kaur Dhillon, Registered Massage Therapist</span></div>
+  </footer>
+  <script>(function(){
+  var parts = new Intl.DateTimeFormat('en-CA', {timeZone:'America/Winnipeg', year:'numeric', month:'2-digit', day:'2-digit'}).formatToParts(new Date());
+  var values = {};
+  parts.forEach(function(part){ values[part.type] = part.value; });
+  var winnipegDate = values.year + '-' + values.month + '-' + values.day;
+  var newPricesActive = winnipegDate >= '2026-08-01';
+  document.querySelectorAll('.price-card').forEach(function(card){
+    var price = card.querySelector('.price');
+    var date = card.querySelector('.price-date');
+    var note = card.querySelector('.price-note');
+    if (newPricesActive) {
+      price.textContent = card.getAttribute('data-new-price');
+      date.textContent = 'Current price';
+      note.textContent = 'Effective August 1, 2026';
+    } else {
+      price.textContent = card.getAttribute('data-old-price');
+      date.textContent = 'Current through July 31, 2026';
+      note.textContent = 'New price from August 1: ' + card.getAttribute('data-new-price');
     }
-
-    function updateUI(){
-      const v = confirmMethod.value;
-
-      depositNote.style.display = 'none';
-      reconfirmNote.style.display = 'none';
-
-      if(v === 'direct_billing'){
-        setRequired(true);
-        confirmHint.textContent = 'Direct billing: insurance provider + member/certificate number are required to confirm the appointment.';
-      }else if(v === 'deposit'){
-        setRequired(false);
-        depositNote.style.display = 'block';
-        confirmHint.textContent = 'Self-pay: a 50% deposit is required to confirm bookings requested without insurance information (arranged after availability is confirmed).';
-      }else{
-        setRequired(false);
-        reconfirmNote.style.display = 'block';
-        confirmHint.textContent = 'Not guaranteed: please reconfirm availability at least 1 hour prior to arrival.';
-      }
-    }
-
-    confirmMethod.addEventListener('change', updateUI);
-    updateUI();
-  </script>
+  });
+})();</script>
 </body>
 </html>
