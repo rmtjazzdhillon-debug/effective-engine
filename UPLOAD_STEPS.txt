@@ -1,0 +1,16 @@
+UPLOAD THESE FIVE FILES TO YOUR GITHUB REPOSITORY:
+
+1. index.html
+2. styles.css
+3. pricing.js
+4. logo.png
+5. treatment-room.jpeg
+
+On GitHub:
+1. Open your website repository.
+2. Click Add file > Upload files.
+3. Upload all five files from this folder.
+4. Select Replace files when prompted, or overwrite the files with the same names.
+5. Commit directly to the main branch.
+
+Do not upload only the ZIP file. Extract it first and upload the five files listed above.

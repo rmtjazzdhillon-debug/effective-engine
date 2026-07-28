@@ -3,227 +3,179 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Perfect Massage Therapy | Registered Massage Therapist in Winnipeg</title>
-  <meta name="description" content="Book registered massage therapy online with Jaskaran Kaur Dhillon, RMT in Winnipeg. Direct billing available for most insurance providers.">
+  <title>Perfect Massage Therapy | RMT Winnipeg</title>
+  <meta name="description" content="Professional registered massage therapy in Winnipeg with secure online booking, insurance receipts and personalized care.">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'sha256-RY+jwXJKr+pRm4nQ8R6CSexEmRIQCqgaoDFFlrucqvk='; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <meta name="format-detection" content="telephone=yes">
-  <meta name="theme-color" content="#155e63">
+  <meta name="theme-color" content="#173e3c">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
   <link rel="icon" href="logo.png" type="image/png">
-  <style>
-    :root{
-      --ink:#16323a; --muted:#5d7278; --primary:#155e63; --primary2:#287f78;
-      --pale:#eef8f5; --warm:#f8f6f0; --line:#dbe8e5; --white:#fff;
-      --shadow:0 16px 45px rgba(18,62,66,.10); --radius:22px;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fbfdfc;line-height:1.6}
-    a{color:inherit}
-    img{max-width:100%;display:block}
-    .wrap{width:min(1120px,calc(100% - 34px));margin:auto}
-    .topbar{background:#0f4b50;color:#fff;text-align:center;padding:9px 15px;font-size:.92rem}
-    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:78px}
-    .brand{display:flex;align-items:center;gap:13px;text-decoration:none;font-weight:800;line-height:1.15}
-    .brand img{width:54px;height:54px;object-fit:contain;border-radius:50%}
-    .brand small{display:block;color:var(--muted);font-weight:600;margin-top:4px}
-    nav{display:flex;align-items:center;gap:22px}
-    nav a{text-decoration:none;font-weight:650;font-size:.95rem}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:13px 20px;text-decoration:none;font-weight:800;border:1px solid transparent;transition:.2s ease;cursor:pointer}
-    .btn:hover{transform:translateY(-1px)}
-    .btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 22px rgba(21,94,99,.22)}
-    .btn-primary:hover{background:#104f54}
-    .btn-light{background:#fff;color:var(--primary);border-color:#bcd8d3}
-    .btn-outline{background:transparent;color:var(--primary);border-color:var(--primary)}
-    .hero{padding:76px 0 56px;background:radial-gradient(circle at 86% 16%,#dff5ef 0,transparent 36%),linear-gradient(135deg,#f7fbfa,#f8f6f0)}
-    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}
-    .eyebrow{display:inline-block;background:#dff2ed;color:#155e63;border-radius:999px;padding:7px 12px;font-size:.86rem;font-weight:800;letter-spacing:.02em}
-    h1{font-size:clamp(2.35rem,5vw,4.6rem);line-height:1.03;letter-spacing:-.05em;margin:18px 0 20px;max-width:780px}
-    h2{font-size:clamp(1.85rem,3.5vw,3rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 14px}
-    h3{margin:0 0 10px;font-size:1.2rem}
-    .lead{font-size:1.16rem;color:var(--muted);max-width:700px}
-    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-    .trust{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:26px;color:#3e5b61;font-weight:650;font-size:.94rem}
-    .hero-card{background:#fff;border:1px solid var(--line);border-radius:30px;padding:22px;box-shadow:var(--shadow)}
-    .hero-card img{width:100%;max-height:360px;object-fit:contain;border-radius:20px;background:#f3faf8}
-    .hero-card p{text-align:center;margin:15px 0 2px;font-weight:800}
-    section{padding:74px 0}
-    .section-head{max-width:720px;margin-bottom:32px}
-    .section-head p{color:var(--muted);margin:0}
-    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-    .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:27px;box-shadow:0 10px 30px rgba(17,72,77,.06)}
-    .price{font-size:2.2rem;line-height:1;font-weight:900;color:var(--primary);margin:16px 0 8px}
-    .price-date{font-weight:800;color:#31565a;margin-bottom:4px}
-    .price-note{font-size:.9rem;color:var(--muted);margin-bottom:16px;min-height:1.5em}
-    .card p{color:var(--muted);margin:0 0 20px}
-    .service-no{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#dff2ed;color:var(--primary);font-weight:900;margin-bottom:16px}
-    .pale{background:var(--pale)}
-    .booking-box{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:#0f4b50;color:#fff;border-radius:30px;padding:38px;box-shadow:var(--shadow)}
-    .booking-box p{color:#d8ece9}
-    .steps{display:grid;gap:14px}
-    .step{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);padding:15px;border-radius:16px}
-    .step b{display:grid;place-items:center;min-width:30px;height:30px;border-radius:50%;background:#fff;color:#0f4b50}
-    .policy{border-left:5px solid var(--primary);background:#fff;padding:24px 26px;border-radius:0 18px 18px 0;box-shadow:0 10px 30px rgba(17,72,77,.06)}
-    .policy ul{margin:12px 0 0;padding-left:20px}
-    .policy li{margin:8px 0}
-    .notice{margin-top:24px;background:#fff8e8;border:1px solid #efdca8;padding:18px 20px;border-radius:16px;color:#644f1e}
-    .about{display:grid;grid-template-columns:.85fr 1.15fr;gap:36px;align-items:center}
-    .about img{width:100%;max-width:420px;margin:auto;border-radius:28px;background:#fff;border:1px solid var(--line);padding:16px;box-shadow:var(--shadow)}
-    .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .contact-item{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
-    .contact-item b{display:block;margin-bottom:5px}
-    footer{background:#0b373b;color:#d9eeee;padding:30px 0}
-    .footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
-    .small{font-size:.9rem;color:var(--muted)}
-    .secure{display:flex;gap:10px;align-items:flex-start;background:#eff8f5;border:1px solid #cfe6e0;padding:15px 18px;border-radius:16px;margin-top:18px;color:#31565a}
-    .secure strong{color:#174f54}
-    @media(max-width:850px){
-      nav a:not(.btn){display:none}.hero-grid,.booking-box,.about{grid-template-columns:1fr}.grid-3,.contact-grid{grid-template-columns:1fr}.hero{padding-top:48px}.hero-card{max-width:560px}.nav{min-height:70px}.brand span{font-size:.92rem}.brand img{width:46px;height:46px}
-    }
-    @media(max-width:520px){.wrap{width:min(100% - 24px,1120px)}.btn{width:100%}.actions{display:grid}.booking-box{padding:25px}.topbar{font-size:.8rem}.brand small{display:none}h1{font-size:2.55rem}}
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="topbar">New pricing effective August 1, 2026 • Online booking and secure intake forms</div>
-  <header>
-    <div class="wrap nav">
+  <header class="site-header">
+    <div class="container nav-wrap">
       <a class="brand" href="#top" aria-label="Perfect Massage Therapy home">
-        <img src="logo.png" alt="Jaskaran Kaur Dhillon, Registered Massage Therapist logo">
-        <span>Perfect Massage Therapy<small>Jaskaran Kaur Dhillon, RMT</small></span>
+        <img src="logo.png" alt="Perfect Massage Therapy logo" width="56" height="56">
+        <span><strong>Perfect Massage Therapy</strong><small>Jaskaran Kaur Dhillon, RMT</small></span>
       </a>
-      <nav aria-label="Main navigation">
-        <a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#policy">Policy</a><a href="#contact">Contact</a>
-        <a class="btn btn-primary" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book Online</a>
-      </nav>
+      <a class="button button-small" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book Online</a>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <span class="eyebrow">Registered Massage Therapist • Winnipeg</span>
-          <h1>Professional massage therapy, booked on your schedule.</h1>
-          <p class="lead">View live availability and book online instantly. Therapeutic, relaxation, and TMJ pain support sessions are personalized to your comfort and goals.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">View Availability & Book</a>
-            <a class="btn btn-light" href="sms:+14315577835?body=Hi%20Jaskaran%2C%20I%20have%20a%20question%20about%20massage%20therapy.">Send a Text Enquiry</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Registered Massage Therapy · Winnipeg</p>
+          <h1>Professional care in a calm, private setting.</h1>
+          <p class="intro">Personalized massage therapy for pain relief, recovery, relaxation, pregnancy care and family wellness.</p>
+          <div class="hero-actions">
+            <a class="button" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">View Availability & Book</a>
+            <a class="text-link" href="sms:+14315577835?body=Hi%20Jaskaran%2C%20I%20have%20a%20question%20about%20massage%20therapy.">Text a Question →</a>
           </div>
-          <div class="trust"><span>✓ Secure Square booking</span><span>✓ Insurance receipts</span><span>✓ Consent-first care</span></div>
+          <div class="trust-row" aria-label="Clinic features">
+            <span>Secure Square booking</span>
+            <span>Insurance receipts</span>
+            <span>Consent-first care</span>
+          </div>
         </div>
-        <div class="hero-card">
-          <img src="logo.png" alt="Perfect Massage Therapy logo">
+        <div class="hero-mark" aria-hidden="true">
+          <div class="logo-frame"><img src="logo.png" alt=""></div>
           <p>Advanced training in TMJ pain management</p>
         </div>
       </div>
     </section>
 
-    <section id="pricing">
-      <div class="wrap">
-        <div class="section-head"><h2>Session pricing</h2><p>Prices update automatically on August 1, 2026. Insurance coverage depends on each client’s plan.</p></div>
-        <div class="grid-3">
-          <article class="card price-card" data-old-price="$99.75" data-new-price="$105"><h3>60 minutes</h3><div class="price">$105</div><div class="price-date">Effective August 1, 2026</div><div class="price-note">Appointments before August 1: $99.75</div><p>Focused therapeutic or relaxation massage.</p><a class="btn btn-outline" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book 60 Minutes</a></article>
-          <article class="card price-card" data-old-price="$145" data-new-price="$155"><h3>90 minutes</h3><div class="price">$155</div><div class="price-date">Effective August 1, 2026</div><div class="price-note">Appointments before August 1: $145</div><p>More time for multiple areas or full-body care.</p><a class="btn btn-outline" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book 90 Minutes</a></article>
-          <article class="card price-card" data-old-price="$199.50" data-new-price="$210"><h3>120 minutes</h3><div class="price">$210</div><div class="price-date">Effective August 1, 2026</div><div class="price-note">Appointments before August 1: $199.50</div><p>Extended full-body and focused therapeutic work.</p><a class="btn btn-outline" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book 120 Minutes</a></article>
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-heading">
+          <p class="kicker">Treatments</p>
+          <h2>Choose your session</h2>
+          <p>All appointments include consultation, assessment and personalized treatment.</p>
+        </div>
+        <div class="treatment-grid" aria-label="Massage therapy services offered">
+          <article class="treatment-card">
+            <h3>Relaxation Massage</h3>
+            <p>Gentle, flowing techniques to reduce stress, ease general tension and support relaxation.</p>
+          </article>
+          <article class="treatment-card">
+            <h3>Deep Tissue Massage</h3>
+            <p>Focused pressure and slower techniques for persistent muscle tightness and deeper tension.</p>
+          </article>
+          <article class="treatment-card">
+            <h3>Chinese Massage</h3>
+            <p>Traditional hands-on techniques designed to improve movement, reduce tension and support balance.</p>
+          </article>
+          <article class="treatment-card">
+            <h3>TMJ-Focused Massage</h3>
+            <p>Targeted care for jaw, face, neck and related muscle tension, based on comfort and consent.</p>
+          </article>
+          <article class="treatment-card">
+            <h3>Prenatal Massage</h3>
+            <p>Comfort-focused massage adapted for pregnancy to ease common muscle tension and support relaxation.</p>
+          </article>
+          <article class="treatment-card">
+            <h3>Postpartum Recovery Massage</h3>
+            <p>Supportive care for muscle fatigue, tension and physical recovery after childbirth.</p>
+          </article>
+          <article class="treatment-card">
+            <h3>Kids Massage</h3>
+            <p>Gentle, age-appropriate massage with parent or guardian consent and comfort-first communication.</p>
+          </article>
+          <article class="treatment-card">
+            <h3>Cupping Massage</h3>
+            <p>Cupping may be included when appropriate to help address muscle tension and restricted areas.</p>
+          </article>
+        </div>
+        <p class="service-note"><strong>One simple price structure:</strong> choose the treatment style you need, then select 60, 90 or 120 minutes. Treatment is always adjusted to your comfort and goals.</p>
+        <div class="pricing-grid">
+          <article class="price-card" data-old-price="$99.75" data-new-price="$105">
+            <div><span class="duration">60 minutes</span><p>Focused treatment or relaxation massage.</p></div>
+            <div class="price-wrap"><strong class="price">$105</strong><small class="price-note">Effective August 1, 2026</small></div>
+            <a href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book 60 min</a>
+          </article>
+          <article class="price-card featured" data-old-price="$145" data-new-price="$155">
+            <div><span class="duration">90 minutes</span><p>Extra time for multiple areas or full-body care.</p></div>
+            <div class="price-wrap"><strong class="price">$155</strong><small class="price-note">Effective August 1, 2026</small></div>
+            <a href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book 90 min</a>
+          </article>
+          <article class="price-card" data-old-price="$199.50" data-new-price="$210">
+            <div><span class="duration">120 minutes</span><p>Extended therapeutic and full-body treatment.</p></div>
+            <div class="price-wrap"><strong class="price">$210</strong><small class="price-note">Effective August 1, 2026</small></div>
+            <a href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book 120 min</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="services" class="pale">
-      <div class="wrap">
-        <div class="section-head"><h2>Massage therapy services</h2><p>Pressure and techniques are adjusted throughout the appointment based on your comfort.</p></div>
-        <div class="grid-3">
-          <article class="card"><div class="service-no">1</div><h3>Therapeutic Massage</h3><p>Targeted care for neck, shoulders, back, hips, muscle tension, and mobility concerns.</p></article>
-          <article class="card"><div class="service-no">2</div><h3>Relaxation Massage</h3><p>Calming full-body treatment to reduce stress, support sleep, and ease general tension.</p></article>
-          <article class="card"><div class="service-no">3</div><h3>TMJ Pain Support</h3><p>Consent-based support for jaw tension and related neck, upper-back, and headache patterns.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="booking">
-      <div class="wrap">
-        <div class="booking-box">
-          <div>
-            <h2>Book online and complete intake securely</h2>
-            <p>Square shows live availability. Once booking is completed, the appointment is added automatically. A secure intake form can then be sent by text or email through Square.</p>
-            <a class="btn btn-light" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Open Secure Booking</a>
+    <section class="section room-section" id="treatment-space">
+      <div class="container room-grid">
+        <figure class="room-photo">
+          <img src="treatment-room.jpeg" alt="Bright, private treatment room at Perfect Massage Therapy with a professional massage table" width="1600" height="1067" loading="lazy">
+        </figure>
+        <div class="room-copy">
+          <p class="kicker">Your treatment space</p>
+          <h2>A calm, comfortable room designed for your care.</h2>
+          <p>Enjoy your appointment in a clean, private and welcoming treatment room. The space is professionally arranged to help you feel comfortable from the moment you arrive.</p>
+          <p>A <strong>self-heating massage table</strong> provides added warmth and comfort during your session. Heat is always adjusted to your preference.</p>
+          <div class="room-features" aria-label="Treatment room features">
+            <span>Private treatment room</span>
+            <span>Self-heating massage table</span>
+            <span>Clean and professional setting</span>
           </div>
-          <div class="steps">
-            <div class="step"><b>1</b><span>Choose a service, available date, and time.</span></div>
-            <div class="step"><b>2</b><span>Enter contact information and a card securely in Square for no-show protection.</span></div>
-            <div class="step"><b>3</b><span>Complete the secure intake form sent by Square through text or email.</span></div>
-            <div class="step"><b>4</b><span>Receive a reminder one day before the appointment.</span></div>
-          </div>
         </div>
-        <div class="secure"><span aria-hidden="true">🔒</span><div><strong>Card and health-information security:</strong> This website never asks for or stores card numbers, expiry dates, CVV codes, or health-history details. Card information and intake forms are completed only through Square’s secure system.</div></div>
       </div>
     </section>
 
-    <section id="policy" class="pale">
-      <div class="wrap">
-        <div class="section-head"><h2>Cancellation and no-show policy</h2><p>A valid card is required through Square to protect reserved appointment time.</p></div>
-        <div class="policy">
-          <h3>24-hour notice</h3>
-          <ul>
-            <li>Your card is not charged simply for booking unless Square clearly shows otherwise.</li>
-            <li>Appointments cancelled with less than 24 hours’ notice or missed without notice may be charged the cancellation or no-show fee displayed during booking.</li>
-            <li>Cancellation and no-show fees are the client’s responsibility and cannot be billed to insurance because no treatment was provided.</li>
-            <li>By completing the Square booking, the client accepts the policy presented during checkout.</li>
-          </ul>
-        </div>
-        <div class="notice"><strong>Insurance:</strong> Direct billing may be available for treatment appointments, depending on the client’s plan. Do not send insurance identification, date of birth, or card information through ordinary website messages, email, or text.</div>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="wrap about">
-        <img src="logo.png" alt="Jaskaran Kaur Dhillon, RMT">
+    <section class="section booking-section" id="booking">
+      <div class="container booking-panel">
         <div>
-          <span class="eyebrow">About your therapist</span>
-          <h2>Jaskaran Kaur Dhillon, RMT</h2>
-          <p>I provide professional, respectful, and personalized registered massage therapy. Each session begins with a brief intake so treatment can be adjusted to your goals, health history, and comfort.</p>
-          <p><strong>MTAM Registration:</strong> MT251202AM<br><strong>Clinic:</strong> Unit A, 2810 Pembina Highway, Winnipeg, Manitoba R3T 2H8</p>
-          <div class="actions"><a class="btn btn-primary" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book Online</a><a class="btn btn-light" href="tel:+14315577835">Call (431) 557-7835</a></div>
+          <p class="kicker light">Simple online booking</p>
+          <h2>See live availability and book instantly.</h2>
+          <p>Choose your treatment and time through Square. Your card and intake information are entered securely in Square—not on this website.</p>
+        </div>
+        <a class="button button-light" href="https://app.squareup.com/appointments/book/hsoh034mwusmjr/LG01WGH2Z3X7E/start" target="_blank" rel="noopener noreferrer">Book Securely</a>
+      </div>
+    </section>
+
+    <section class="section policy-section" id="policy">
+      <div class="container policy-grid">
+        <div>
+          <p class="kicker">Appointment policy</p>
+          <h2>Clear and respectful scheduling</h2>
+        </div>
+        <div class="policy-card">
+          <p><strong>24-hour notice is required</strong> to cancel or reschedule. Late cancellations and missed appointments are charged the full scheduled treatment fee.</p>
+          <p>Appointments begin at the booked start time. Late arrival, washroom use, consultation, changing and billing are included in the reserved appointment time. The appointment still ends at the scheduled time.</p>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="pale">
-      <div class="wrap">
-        <div class="section-head"><h2>Contact</h2><p>For appointment availability, use online booking. For a question, call or text directly.</p></div>
-        <div class="contact-grid">
-          <div class="contact-item"><b>Call or text</b><a href="tel:+14315577835">(431) 557-7835</a></div>
-          <div class="contact-item"><b>Email</b><a href="mailto:rmtjazzdhillon@gmail.com">rmtjazzdhillon@gmail.com</a></div>
-          <div class="contact-item"><b>Clinic</b><span>Unit A, 2810 Pembina Highway<br>Winnipeg, MB R3T 2H8</span></div>
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="kicker">Perfect Massage Therapy</p>
+          <h2>Jaskaran Kaur Dhillon, RMT</h2>
+          <p>MTAM Registration #MT251202AM</p>
         </div>
+        <address>
+          <a href="tel:+14315577835">(431) 557-7835</a>
+          <a href="mailto:rmtjazzdhillon@gmail.com">rmtjazzdhillon@gmail.com</a>
+          <span>Unit A, 2810 Pembina Highway<br>Winnipeg, MB R3T 2H8</span>
+        </address>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="wrap footer-row"><span>© 2026 Perfect Massage Therapy</span><span>Jaskaran Kaur Dhillon, Registered Massage Therapist</span></div>
+    <div class="container footer-wrap">
+      <span>© 2026 Perfect Massage Therapy</span>
+      <span>Secure booking powered by Square</span>
+    </div>
   </footer>
-  <script>(function(){
-  var parts = new Intl.DateTimeFormat('en-CA', {timeZone:'America/Winnipeg', year:'numeric', month:'2-digit', day:'2-digit'}).formatToParts(new Date());
-  var values = {};
-  parts.forEach(function(part){ values[part.type] = part.value; });
-  var winnipegDate = values.year + '-' + values.month + '-' + values.day;
-  var newPricesActive = winnipegDate >= '2026-08-01';
-  document.querySelectorAll('.price-card').forEach(function(card){
-    var price = card.querySelector('.price');
-    var date = card.querySelector('.price-date');
-    var note = card.querySelector('.price-note');
-    if (newPricesActive) {
-      price.textContent = card.getAttribute('data-new-price');
-      date.textContent = 'Current price';
-      note.textContent = 'Effective August 1, 2026';
-    } else {
-      price.textContent = card.getAttribute('data-old-price');
-      date.textContent = 'Current through July 31, 2026';
-      note.textContent = 'New price from August 1: ' + card.getAttribute('data-new-price');
-    }
-  });
-})();</script>
+  <script src="pricing.js" defer></script>
 </body>
 </html>
